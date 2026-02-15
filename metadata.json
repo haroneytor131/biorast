@@ -1,0 +1,7 @@
+{
+  "name": "BIORAST.IO",
+  "description": "An intelligent gardening assistant that identifies plants from photos and provides detailed care instructions and a chat interface for follow-up questions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
